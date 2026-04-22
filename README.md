@@ -1,6 +1,6 @@
 # PAG Delivery Ops
 
-Lightweight internal delivery-ops tool for Ajaia's **Patient Acquisition &
+Lightweight internal delivery-ops tool **Patient Acquisition &
 Growth Agent (PAG Agent)** engagement — an AI agent that engages inbound and
 dormant leads via SMS, answers questions, and books appointments into provider
 calendars for a hospital client.
